@@ -30,5 +30,5 @@ three Dataset full description: Analysis of genetic and climatic data of SARS-Co
 
 [Koshkarov, A., Li, W., Luu, M. L., & Tahiri, N. (2022). Phylogeography: Analysis of genetic and climatic data of SARS-CoV-2.](https://conference.scipy.org/proceedings/scipy2022/nadia_tahiri.html)
 
-## email Contact 📧 
+## Contact 📧 
 Please email us at : [Nadia.Tahiri@USherbrooke.ca](mailto:Nadia.Tahiri@USherbrooke.ca) for any question or feedback.
