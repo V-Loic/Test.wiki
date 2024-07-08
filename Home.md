@@ -1,6 +1,6 @@
-# Welcome to the 🌳 aPhyloGeo++ wiki!
+# Welcome to the 🌳 iPhyloGeo++ wiki!
 
-aPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. aPhyloGeo++ is an open-source multi-platform application
+iPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. iPhyloGeo++ is an open-source multi-platform application
 designed by the team of Professor [Nadia Tahiri](https://tahirinadia.github.io/) (University of Sherbrooke, Quebec, Canada). It is implemented
 in Python. This tool can be used to obtain trees from climatic data of the regions where the samples have been collected. Those climatic trees
 are then used for topological and evolutionary comparison against phylogenetic trees from multiple sequence alignments (MSAs) using the [Least
