@@ -2,11 +2,15 @@
 
 ## Launching the application
 Once the application is installed on your computer, you can launch it and you will arrive on the home page :
+
 ![image](https://github.com/V-Loic/Test/assets/93583836/b59ca703-8e75-4a08-a5ca-3f2192e1b9de)
 
 You will then have the choice between three buttons and the 'Dark Mode' button.
 
 ## Genetic Data
+
+![image](https://github.com/V-Loic/Test/assets/93583836/3c103f4a-e99c-4da0-a580-709649b2b3a9)
+
 In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and alignment will be done when using the `Sequence Alignment` button.
 
 1. Select your sequence file in an accepted format (Fasta) through the **File browser** button.
@@ -17,6 +21,9 @@ In the genetic data tab, the user can load a sequence file (only Fasta files are
 
 
 ## Climatic Data
+
+![image](https://github.com/V-Loic/Test/assets/93583836/58932e86-0a0c-4aeb-9782-b047979c929d)
+
 After selecting the required file for the climatic data section, a tab and a map will automatically be generated.
 
 1. Select your climatic file in an accepted format (csv) through the **File browser** button.
