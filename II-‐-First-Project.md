@@ -1,0 +1,23 @@
+# Getting started
+
+
+## Genetic Data
+In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and alignment will be done when using the `sequence alignment` button.
+
+1. Select your sequence file in an accepted format (Fasta) through the **File browser** button.
+2. Once the file is loaded, the sequence will appear in the main window.
+3. Launch the sequence alignment through the **Sequence Alignment** button.
+  - The sequence alignment process might be CPU demanding so a good PC configuration can be necessary, with an Mac M1 chip, the whole process can take 2 to 3 minutes.
+  - When the process is done the sequence aligned will be displayed on the main window
+
+
+## Climatic Data
+After selecting the required file for the climatic data section, a tab and a map will automatically be generated.
+
+1. Select your climatic file in an accepted format (csv) through the **File browser** button.
+2. Once the file is loaded, the tab and the map will appear in the main window.
+
+
+## Display results
+With both genetic and climatic data we can now move forward to the last section, the **Results** tab.
+
