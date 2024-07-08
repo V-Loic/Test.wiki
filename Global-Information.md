@@ -1,4 +1,6 @@
-# 🌳 Welcome to the iPhyloGeo++ wiki! 🌳 
+# A new way to render phylogenetic data
+
+🌳 Welcome to the iPhyloGeo++ wiki! 🌳 
 
 iPhyloGeo++ is a bioinformatics pipeline dedicated to the analysis of phylogeography. iPhyloGeo++ is an open-source multi-platform application
 designed by the team of Professor [Nadia Tahiri](https://tahirinadia.github.io/) (University of Sherbrooke, Quebec, Canada). It is implemented
