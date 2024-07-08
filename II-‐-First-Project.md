@@ -2,7 +2,7 @@
 
 
 ## Genetic Data
-In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and alignment will be done when using the `sequence alignment` button.
+In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and alignment will be done when using the `Sequence Alignment` button.
 
 1. Select your sequence file in an accepted format (Fasta) through the **File browser** button.
 2. Once the file is loaded, the sequence will appear in the main window.
