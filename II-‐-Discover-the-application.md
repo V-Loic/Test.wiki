@@ -1,5 +1,10 @@
 # Getting Started
 
+## Launching the application
+Once the application is installed on your computer, you can launch it and you will arrive on the home page :
+![image](https://github.com/V-Loic/Test/assets/93583836/b59ca703-8e75-4a08-a5ca-3f2192e1b9de)
+
+You will then have the choice between three buttons and the 'Dark Mode' button.
 
 ## Genetic Data
 In the genetic data tab, the user can load a sequence file (only Fasta files are accepted) and alignment will be done when using the `Sequence Alignment` button.
